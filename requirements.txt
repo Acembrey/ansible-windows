@@ -1,0 +1,4 @@
+pywinrm
+pypsrp
+pyspnego[kerberos]
+requests
